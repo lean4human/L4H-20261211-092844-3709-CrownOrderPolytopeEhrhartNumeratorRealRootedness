@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Size two is included. Sizes zero and one are excluded by the bound.",
+      "clause": "crown-size",
+      "conclusion": "The proposition asserts real-rootedness at each admitted crown size.",
+      "definitions": "The size counts the elements in each of the two rows of the crown.",
+      "dependencies": "The correspondence uses the natural numbers inside the integers and the stated lower bound.",
+      "hypotheses": "The explicit lower bound is two in the manuscript and the target.",
+      "nonvacuity": "Size two supplies a witness that the size domain is nonempty.",
+      "quantifiers": "Each integer at least two corresponds uniquely to a natural number at least two, and the binder covers all such sizes.",
+      "scope_and_credit": "The size bound is the one in the conjecture posed by Lundström and Leite on page twenty.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The successor of the last index is the first index. Size two gives all four pairs between the lower and upper rows.",
+      "clause": "cyclic-covers",
+      "conclusion": "Each upper coordinate bounds its matching lower coordinate and the cyclic successor lower coordinate.",
+      "definitions": "The lower row is the first component and the upper row is the second. The successor advances the lower index modulo the size.",
+      "dependencies": "Section One gives the alternating covers and the wraparound. Section Two uses weak coordinate inequalities on covers.",
+      "hypotheses": "The size bound makes the modulus positive. Both directed covers use the lower row as the smaller endpoint.",
+      "nonvacuity": "There are two rows of the stated size, and the zero assignment satisfies both comparison families.",
+      "quantifiers": "Each index from one through the size is represented by its predecessor in the finite index type.",
+      "scope_and_credit": "The manuscript renames the odd labels of the authors’ crown in the lower row and the even labels in the upper row.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Both zero and the dilation are allowed values. Equality is allowed along each cover.",
+      "clause": "order-polytope",
+      "conclusion": "Reading both rows as integer coordinates gives a bijection between the subtype and the lattice points of the dilation.",
+      "definitions": "The two rows encode the order-polytope coordinates. The finite values represent integers from zero through the dilation.",
+      "dependencies": "Transitivity extends the cover comparisons to all comparable pairs. Section Two identifies full dimension and integral vertices.",
+      "hypotheses": "At unit scale the real coordinates lie in the unit cube. Nonnegative dilation preserves the weak cover inequalities.",
+      "nonvacuity": "Both rows can be set to zero, providing a lattice point at every nonnegative dilation.",
+      "quantifiers": "The subtype predicate requires the two comparisons at every finite row index.",
+      "scope_and_credit": "The coordinates implement the order polytope from Section Two applied to the authors’ crown.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At dilation zero every coordinate has one possible value, so the count is one and agrees with the manuscript.",
+      "clause": "lattice-count",
+      "conclusion": "The resulting cardinality gives the lattice count for the corresponding coefficient of the Ehrhart series.",
+      "definitions": "The cardinality counts the finite subtype of pairs of bounded coordinate rows satisfying the order comparisons.",
+      "dependencies": "Scaling the unit cube gives the bounds for positive dilation. The zero dilation is separately the singleton origin.",
+      "hypotheses": "Dilation is nonnegative. The coordinate values are integers and both order comparisons are weak.",
+      "nonvacuity": "The origin survives at every dilation and the coordinate bounds ensure finiteness.",
+      "quantifiers": "The lattice-point count is defined at every natural dilation, including zero.",
+      "scope_and_credit": "The counts specialize the Ehrhart construction in Section Two. Zero dilation supplies the initial term.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The inner sum includes zero and ends at the monomial degree, making each natural subtraction exact. The outer range includes the dimension.",
+      "clause": "ehrhart-numerator",
+      "conclusion": "Each monomial receives the corresponding Ehrhart numerator coefficient embedded in the complex numbers.",
+      "definitions": "Multiplying the counting series by the denominator gives the alternating binomial convolution used to construct the polynomial.",
+      "dependencies": "Section Two gives the rational Ehrhart series and the degree bound. The denominator expands by the binomial theorem and has constant term one.",
+      "hypotheses": "The order polytope is integral and full-dimensional with dimension twice its size. The numerator degree is at most that dimension.",
+      "nonvacuity": "The numerator has constant coefficient one, given by the count of the zero dilation.",
+      "quantifiers": "The series uses all nonnegative dilations. The target takes all numerator coefficients up through twice the crown size.",
+      "scope_and_credit": "This is the numerator in the authors’ conjecture. Corollary Five dot Thirteen confirms a sharper degree bound.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Repeated roots are allowed. The paper gives a repeated root at size two.",
+      "clause": "all-roots-real",
+      "conclusion": "Every complex root has zero imaginary part, which is the implication in the manuscript and the paper.",
+      "definitions": "A complex number lies on the real line precisely when its imaginary part vanishes.",
+      "dependencies": "The conclusion uses the numerator correspondence and the standard embedding of the reals into the complex numbers.",
+      "hypotheses": "The sole premise on the complex number is that evaluation of the Ehrhart numerator there is zero.",
+      "nonvacuity": "The numerator is nonzero by its constant coefficient and has positive degree at every admitted size by the source’s degree result.",
+      "quantifiers": "The outer size binder and the inner complex binder cover every admissible size and every complex number.",
+      "scope_and_credit": "The direction is the assertion of Lundström and Leite. They report finite verification for sizes two through six.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "d314c102512be03c59bcedcbcd243a5bea56505da3390abade6d8dc9d91c08c2",
+  "repository": "lean4human/L4H-20261211-092844-3709-CrownOrderPolytopeEhrhartNumeratorRealRootedness",
+  "reviewer_operation": "site-review-YvnUTwR151jaN6wpa545kZjGRvRpGGv0rSM6pE7CZpw",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The frozen statement covers the full conjecture in Section Five. The clauses trace the size bound, both cyclic covers, the order-polytope coordinates, all nonnegative lattice-point dilations, the full Ehrhart numerator and the universal complex-root implication. Sections One and Two justify the definitions, and the dimension bound justifies all retained coefficients. The finite verification and the separate face-vector conjecture each retain their own attribution and scope.",
+  "source_digest": "9eba7d3067584f3d7bef860067435b174e6e07b3e3aed724e78196d81a7bdd58",
+  "target_id": "proposition"
+}
