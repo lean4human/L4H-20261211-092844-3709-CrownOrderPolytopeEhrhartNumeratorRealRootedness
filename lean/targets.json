@@ -24,6 +24,30 @@
           "value": "该猜想询问尺寸至少为二的每个冠形序多胞体的 Ehrhart 分子多项式是否只有实根。"
         }
       },
+      "review": {
+        "boundary_cases": "Size two is included, cyclic indexing closes the last cover, zero dilation gives one point, and the root condition allows repeated roots.",
+        "correspondence": {
+          "conclusion": "Every complex root of the Ehrhart numerator of each admitted crown order polytope is real.",
+          "correspondence": "Two bounded coordinate rows encode the dilated lattice points. The finite sums give the complete numerator by the Ehrhart degree bound. Zero imaginary part expresses realness.",
+          "definitions": "Sections One and Two give the cyclic crown, its order polytope, and the Ehrhart numerator of a lattice polytope. The manuscript specializes these definitions.",
+          "hypotheses": "The crown size is an integer at least two. For each complex number, vanishing of the numerator is the premise of the realness implication.",
+          "reviewer": "site-review-YvnUTwR151jaN6wpa545kZjGRvRpGGv0rSM6pE7CZpw",
+          "scope": "This is the standalone conjecture about the Ehrhart numerator. The source separately treats the geometric face vector and reports finite checks of the present conjecture.",
+          "source_statement": "The original proposition is Conjecture Five dot Eighteen on page twenty of version three of Order polytopes of crown posets."
+        },
+        "dependencies": "The source gives the order-polytope dimension, integral vertices and the Ehrhart series degree bound. The target constructs the finite counts and polynomial using Mathlib.",
+        "domains": "Size and dilation use natural numbers with their respective bounds. Integer coordinates are represented by finite types and roots range over the complex numbers.",
+        "evidence": {
+          "audit_sha256": "47f1af1daa77ff4f64ec7ce5b254002538637b81aa8bff81db33f866c3bb00e5",
+          "owner_pull_request": 1,
+          "proposal_sha256": "d314c102512be03c59bcedcbcd243a5bea56505da3390abade6d8dc9d91c08c2"
+        },
+        "nonvacuity": "The allowed sizes include two, every dilation has the origin, and the constant numerator coefficient is one. The source gives positive degree at every included size.",
+        "preparer": "site-publication-5771f3bbd5f384283995cd210c17231be8ec1742",
+        "reviewer": "site-review-YvnUTwR151jaN6wpa545kZjGRvRpGGv0rSM6pE7CZpw",
+        "source_sha256": "9eba7d3067584f3d7bef860067435b174e6e07b3e3aed724e78196d81a7bdd58",
+        "target_digest": "be4687b2aab68d08d9d6309ce3369dbe3778a540d8ccb8614c076cf3252c8f4f"
+      },
       "source": {
         "authors": [
           "Teemu Lundström",
@@ -35,7 +59,7 @@
         "revision": "5771f3bbd5f384283995cd210c17231be8ec1742",
         "sha256": "9eba7d3067584f3d7bef860067435b174e6e07b3e3aed724e78196d81a7bdd58"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "be4687b2aab68d08d9d6309ce3369dbe3778a540d8ccb8614c076cf3252c8f4f"
     }
   }
