@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-092844-3709-CrownOrderPolytopeEhrhartNumeratorRealRootedness",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For an integer $n\\ge 2$, let $C_{2n}$ be the crown poset on $a_1,\\ldots,a_n,b_1,\\ldots,b_n$ with cover relations $a_i\\prec b_i$ and $a_{i+1}\\prec b_i$ for $1\\le i\\le n$, where $a_{n+1}=a_1$. Write $P_n=\\mathcal{O}(C_{2n})$ for its order polytope. Define its Ehrhart numerator $h^*_{P_n}(t)$ by the formal power series identity\n$$\n\\sum_{k\\ge 0} \\#(kP_n\\cap\\mathbb{Z}^{2n})\\,t^k\n=\\frac{h^*_{P_n}(t)}{(1-t)^{2n+1}}.\n$$\nProve that for every integer $n\\ge 2$ and every $z\\in\\mathbb{C}$, if $h^*_{P_n}(z)=0$, then $z\\in\\mathbb{R}$.",
+          "title": "Real-Rootedness of Ehrhart Numerators of Crown Order Polytopes",
+          "value": "The conjecture asks whether the Ehrhart numerator of every crown order polytope of size at least two has only real roots."
+        },
+        "zh": {
+          "statement": "对整数 $n\\ge 2$，设 $C_{2n}$ 是底集为 $a_1,\\ldots,a_n,b_1,\\ldots,b_n$ 的冠形偏序集，其覆盖关系为 $a_i\\prec b_i$ 和 $a_{i+1}\\prec b_i$，其中 $1\\le i\\le n$，并约定 $a_{n+1}=a_1$。记 $P_n=\\mathcal{O}(C_{2n})$ 为它的序多胞体。其 Ehrhart 分子多项式 $h^*_{P_n}(t)$ 由下列形式幂级数恒等式定义：\n$$\n\\sum_{k\\ge 0} \\#(kP_n\\cap\\mathbb{Z}^{2n})\\,t^k\n=\\frac{h^*_{P_n}(t)}{(1-t)^{2n+1}}.\n$$\n证明对每个整数 $n\\ge 2$ 和每个 $z\\in\\mathbb{C}$，若 $h^*_{P_n}(z)=0$，则 $z\\in\\mathbb{R}$。",
+          "title": "冠形序多胞体的 Ehrhart 分子多项式的实根性",
+          "value": "该猜想询问尺寸至少为二的每个冠形序多胞体的 Ehrhart 分子多项式是否只有实根。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Teemu Lundström",
+          "Leonardo Saud Maia Leite"
+        ],
+        "locator": "Conjecture Five dot Eighteen on page twenty. Section One defines the crown on page two. Section Two defines the Ehrhart numerator and order polytope on pages three and four.",
+        "path": "README.md",
+        "prior_credit": "Teemu Lundström and Leonardo Saud Maia Leite posed the conjecture and reported computational verification for sizes two through six.",
+        "revision": "5771f3bbd5f384283995cd210c17231be8ec1742",
+        "sha256": "9eba7d3067584f3d7bef860067435b174e6e07b3e3aed724e78196d81a7bdd58"
+      },
+      "state": "preparing",
+      "target_digest": "be4687b2aab68d08d9d6309ce3369dbe3778a540d8ccb8614c076cf3252c8f4f"
+    }
+  }
 }
